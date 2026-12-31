@@ -1,0 +1,13 @@
+/* A titled group of the command menu's rows, as Pi draws its own (`plugins/commands/menu-parts.module.css`). */
+
+.group {
+	display: grid;
+	gap: var(--semantic-dimension-space-gap-small);
+}
+
+.heading {
+	padding-block: var(--semantic-dimension-space-gap-x-small) 0;
+	padding-inline: var(--semantic-dimension-space-padding-large);
+	color: var(--semantic-color-text-secondary);
+	font: var(--semantic-typography-ui-secondary);
+}

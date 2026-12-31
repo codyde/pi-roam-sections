@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "sidebar-sections",
+	"version": "0.1.0",
+	"title": "Sidebar sections",
+	"description": "Create your own named sections in the sidebar and sort top-level folders and sessions into them, by drag or from a row's menu. Personal and visual only: nothing moves, and access and settings stay the same."
+}
