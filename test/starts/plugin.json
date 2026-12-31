@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "test-starts",
+	"version": "0.1.0",
+	"title": "Test starts",
+	"description": "A way to start of another plugin's, for the project menu's test."
+}
